@@ -17,7 +17,6 @@ L’objectif est de présenter un tableau de bord simple, épuré et accessible,
 ## 🧑‍🎓 Réalisé par
 
 - **Nom :** Marie Haby Youla 
-- **Numéro étudiant :** 300388603
 
 ## 📁 Structure du projet
 
